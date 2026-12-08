@@ -46,5 +46,5 @@ If a downloaded file's hash does not match `SHA256SUMS.txt` on the official `HVM
 
 ## License
 
-Copyright (c) 2026 HVMPS (HV Media Production Studios). All rights reserved.
+Copyright (c) 2026 HeroVibes Ltd. / HVMPS (HV Media Production Studios). All rights reserved.
 See [LICENSE](LICENSE) for full end-user terms.
