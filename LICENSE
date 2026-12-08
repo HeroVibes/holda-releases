@@ -1,0 +1,25 @@
+HVMPS Holda End-User License Agreement (EULA)
+Copyright (c) 2026 HVMPS (HV Media Production Studios). All rights reserved.
+
+1. PROPRIETARY SOFTWARE
+HVMPS Holda ("Software"), including its compiled executables, libraries, visual assets, sound tracks, documentation, and accompanying bridge scripts, is proprietary software owned exclusively by HVMPS (HV Media Production Studios). This repository distributes official compiled releases solely for end-user installation and automated updates. No source code license is granted.
+
+2. PERMITTED USE
+- Free Tier: HVMPS grants you a non-exclusive, non-transferable license to install and use the Free edition of the Software for personal or commercial creative workflows on Windows systems you own or control.
+- Paid Licenses (Holda Pro and Bridge Add-Ons): Upon purchasing a valid license key from HVMPS (hvmps.store) or receiving an authorized key from HVMPS, you are granted a license to activate the unlocked features up to the authorized install limit associated with that key.
+
+3. RESTRICTIONS
+You may NOT:
+(a) Reverse engineer, decompile, disassemble, or attempt to derive the source code or private cryptographic material of the Software, except where explicitly permitted by applicable law;
+(b) Bypass, patch, disable, or tamper with license verification checks, install limits, or entitlement gates;
+(c) Redistribute, sell, rent, sublicense, or publicly host modified versions of the Software or share commercial license keys publicly;
+(d) Remove or alter HVMPS branding, copyright notices, or ownership metadata.
+
+4. LICENSE REVOCATION
+HVMPS reserves the right to revoke any license key that is refunded, obtained fraudulently, publicly leaked, or redistributed in violation of Section 3.
+
+5. WARRANTY DISCLAIMER AND LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL HVMPS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OR INABILITY TO USE THE SOFTWARE.
+
+6. SUPPORT & INQUIRIES
+For licensing, install limit increases, or support inquiries, contact: support@hvmps.com.

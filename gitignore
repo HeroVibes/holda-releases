@@ -1,0 +1,51 @@
+# Private keys, certificates, and secrets (NEVER commit or upload)
+*.pem
+*.key
+*.pfx
+*.p12
+*.snk
+*.jwk
+.env
+*.env
+*secret*
+*token*
+*private*
+
+# Internal admin vaults, customer purchase ledgers, and manager configs
+LicenseRegistry/
+purchases.json
+config.json
+revoked-keys.json
+HVMPS-Holda-Manager*
+
+# Source code, scripts, and internal documentation (this repo hosts Releases only)
+src/
+tools/
+backend/
+tests/
+scripts/
+AI-Guide-Docs/
+Backups/
+IconPackage/
+release-repo-template/
+
+# Build outputs, debug symbols, and local installers (upload installers via GitHub Releases UI only)
+bin/
+obj/
+publish/
+releases/
+symbols/
+*.pdb
+*.exe
+*.zip
+*.nupkg
+*.log
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini
+.DS_Store
